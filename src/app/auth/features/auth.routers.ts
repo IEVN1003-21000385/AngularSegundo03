@@ -10,5 +10,6 @@ export default[
   {
 path: 'sing-up',
     loadComponent:() => import('./sign-up/sign-up.component').then(c=>c.SignUpComponent)
+/* */
   }
 ] as Routes
